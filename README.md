@@ -28,9 +28,9 @@
 ---
 
 ### About Me
-- 🔭 Currently working on **[qeebla](https://github.com/faridadilahz/qeebla)**
-- 🌱 Currently learning **Next.js** & **Tailwind CSS**
-- 💬 Ask me about **Flutter** & **Figma**
+- Currently working on **[qeebla](https://github.com/faridadilahz/qeebla)**
+- Currently learning about **everything**
+- Ask me about **Flutter** & **Figma**
 
 ---
 
