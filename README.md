@@ -42,9 +42,6 @@
 
 ### 📊 GitHub Stats
 <div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=faridadilahz&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies" />
-  </a>
   <br/><br/>
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=faridadilahz&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faridadilahz&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
