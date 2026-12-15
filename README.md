@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
   <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Geist&weight=600&size=28&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Muhammad+Farid+Adilah+Handi;Frontend+Developer+from+Indonesia" alt="Typing SVG" />
 </a>
@@ -27,21 +27,21 @@
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 - 🔭 Currently working on **[qeebla](https://github.com/faridadilahz/qeebla)**
 - 🌱 Currently learning **Next.js** & **Tailwind CSS**
 - 💬 Ask me about **Flutter** & **Figma**
 
 ---
 
-### 🛠️ Languages & Tools
+### Tech Stack
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap,php,mysql,dart,flutter,android,kotlin,java,ionic,firebase,figma,git,docker&perline=9&theme=dark" alt="Tech Stack" />
 </div>
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 <div align="center">
   <br/><br/>
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=faridadilahz&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
